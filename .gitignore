@@ -148,3 +148,9 @@ uploads/
 
 # Logs
 *.log
+
+# Ignore CI4 environment-specific configs
+/app/Config/app.php
+/app/Config/database.php
+# Public user uploads
+public/uploads/*

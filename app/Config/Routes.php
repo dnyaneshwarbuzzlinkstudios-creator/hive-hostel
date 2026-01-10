@@ -5,6 +5,15 @@ use CodeIgniter\Router\RouteCollection;
 /**
  * @var RouteCollection $routes
  */
+
+// ===================== Hive Dubai =====================
+
+
+$routes->get('dubai1', 'Home_Dubai::index');
+
+
+
+
 $routes->get('/', 'Home::index');
 $routes->get('about', 'Home::about');
 $routes->get('hostel', 'Home::hostel');
@@ -134,3 +143,7 @@ $routes->get('admin/callback-requests', 'Master::callbackReq',['filter' => 'admi
 
 $routes->get('admin/enquiries', 'Master::Enquiries',['filter' => 'adminlogin']);
 $routes->post('admin/delete-enquiry', 'Master::deleteEnquiries',['filter' => 'adminlogin']);
+
+
+
+  

@@ -27,8 +27,8 @@ class Database extends Config
     public array $default = [
         'DSN'          => '',
         'hostname'     => 'localhost',
-        'username'     => 'u367712418_hive_db',
-        'password'     => 'Dpawar@123',
+        'username'     => 'root',
+        'password'     => 'root',
         'database'     => 'u367712418_hive_db',
         'DBDriver'     => 'MySQLi',
         'DBPrefix'     => '',
