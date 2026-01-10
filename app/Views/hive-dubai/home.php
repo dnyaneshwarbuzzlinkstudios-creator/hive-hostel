@@ -78,7 +78,7 @@
                     <!-- Card -->
                     <div class="swiper-slide">
                         <div class="bg-white rounded-xl shadow-[0_0_20px_rgba(0,0,0,0.1)] p-4 text-center">
-                            <img src="<?= base_url('images/1.jpg') ?>"
+                            <img src="<?= base_url('images/1.png') ?>"
                                 class="rounded-lg w-full h-48 object-cover mb-4">
                             <span class="block text-[10px] md:text-[14px] uppercase text-[#FFD500] font-[700]">
                                 India
@@ -89,7 +89,7 @@
 
                     <div class="swiper-slide">
                         <div class="bg-white rounded-xl shadow-[0_0_20px_rgba(0,0,0,0.1)] p-4 text-center">
-                            <img src="<?= base_url('images/1.jpg') ?>"
+                            <img src="<?= base_url('images/1.png') ?>"
                                 class="rounded-lg w-full h-48 object-cover mb-4">
                             <span class="block text-[10px] md:text-[14px] uppercase text-[#FFD500] font-[700]">
                                 UAE
@@ -100,7 +100,7 @@
 
                     <div class="swiper-slide">
                         <div class="bg-white rounded-xl shadow-[0_0_20px_rgba(0,0,0,0.1)] p-4 text-center">
-                            <img src="<?= base_url('images/1.jpg') ?>"
+                            <img src="<?= base_url('images/1.png') ?>"
                                 class="rounded-lg w-full h-48 object-cover mb-4">
                             <span class="block text-[10px] md:text-[14px] uppercase text-[#FFD500] font-[700]">
                                 Saudi Arabia
@@ -111,7 +111,7 @@
 
                     <div class="swiper-slide">
                         <div class="bg-white rounded-xl shadow-[0_0_20px_rgba(0,0,0,0.1)] p-4 text-center">
-                            <img src="<?= base_url('images/1.jpg') ?>"
+                            <img src="<?= base_url('images/1.png') ?>"
                                 class="rounded-lg w-full h-48 object-cover mb-4">
                             <span class="block text-[10px] md:text-[14px] uppercase text-[#FFD500] font-[700]">
                                 Saudi Arabia
@@ -122,7 +122,7 @@
 
                     <div class="swiper-slide">
                         <div class="bg-white rounded-xl shadow-[0_0_20px_rgba(0,0,0,0.1)] p-4 text-center">
-                            <img src="<?= base_url('images/1.jpg') ?>"
+                            <img src="<?= base_url('images/1.png') ?>"
                                 class="rounded-lg w-full h-48 object-cover mb-4">
                             <span class="block text-[10px] md:text-[14px] uppercase text-[#FFD500] font-[700]">
                                 Qatar
@@ -162,7 +162,7 @@
                         <div class="bg-white rounded-2xl overflow-hidden shadow-[0_0_30px_rgba(0,0,0,0.25)]">
                             <!-- IMAGE -->
                             <div class="relative">
-                                <img src="<?= base_url('images/1.jpg') ?>" class="w-full h-[240px] object-cover">
+                                <img src="<?= base_url('images/1.png') ?>" class="w-full h-[240px] object-cover">
 
                                 <div class="absolute top-3 left-3 flex gap-2">
                                     <span class="bg-[#FFD700] text-black text-[12px] font-[600] px-3 py-1 rounded-full">FEATURED</span>
@@ -210,7 +210,7 @@
                         <div class="bg-white rounded-2xl overflow-hidden shadow-[0_0_30px_rgba(0,0,0,0.25)]">
                             <!-- IMAGE -->
                             <div class="relative">
-                                <img src="<?= base_url('images/1.jpg') ?>" class="w-full h-[240px] object-cover">
+                                <img src="<?= base_url('images/1.png') ?>" class="w-full h-[240px] object-cover">
 
                                 <div class="absolute top-3 left-3 flex gap-2">
                                     <span class="bg-[#FFD700] text-black text-[12px] font-[600] px-3 py-1 rounded-full">FEATURED</span>
@@ -258,7 +258,7 @@
                         <div class="bg-white rounded-2xl overflow-hidden shadow-[0_0_30px_rgba(0,0,0,0.25)]">
                             <!-- IMAGE -->
                             <div class="relative">
-                                <img src="<?= base_url('images/1.jpg') ?>" class="w-full h-[240px] object-cover">
+                                <img src="<?= base_url('images/1.png') ?>" class="w-full h-[240px] object-cover">
 
                                 <div class="absolute top-3 left-3 flex gap-2">
                                     <span class="bg-[#FFD700] text-black text-[12px] font-[600] px-3 py-1 rounded-full">FEATURED</span>
@@ -306,7 +306,7 @@
                         <div class="bg-white rounded-2xl overflow-hidden shadow-[0_0_30px_rgba(0,0,0,0.25)]">
                             <!-- IMAGE -->
                             <div class="relative">
-                                <img src="<?= base_url('images/1.jpg') ?>" class="w-full h-[240px] object-cover">
+                                <img src="<?= base_url('images/1.png') ?>" class="w-full h-[240px] object-cover">
 
                                 <div class="absolute top-3 left-3 flex gap-2">
                                     <span class="bg-[#FFD700] text-black text-[12px] font-[600] px-3 py-1 rounded-full">FEATURED</span>
@@ -354,7 +354,7 @@
                         <div class="bg-white rounded-2xl overflow-hidden shadow-[0_0_30px_rgba(0,0,0,0.25)]">
                             <!-- IMAGE -->
                             <div class="relative">
-                                <img src="<?= base_url('images/1.jpg') ?>" class="w-full h-[240px] object-cover">
+                                <img src="<?= base_url('images/1.png') ?>" class="w-full h-[240px] object-cover">
 
                                 <div class="absolute top-3 left-3 flex gap-2">
                                     <span class="bg-[#FFD700] text-black text-[12px] font-[600] px-3 py-1 rounded-full">FEATURED</span>
@@ -644,7 +644,7 @@
                 <div class="swiper-slide">
                     <div class="bg-white rounded-xl shadow-[0_8px_25px_rgba(0,0,0,0.08)] p-3">
                         <div class="relative">
-                            <img src="<?= base_url('images/1.jpg') ?>"
+                            <img src="<?= base_url('images/1.png') ?>"
                                  class="rounded-lg w-full h-[170px] object-cover">
 
                             <!-- Badge -->
@@ -665,7 +665,7 @@
                 <div class="swiper-slide">
                     <div class="bg-white rounded-xl shadow-[0_8px_25px_rgba(0,0,0,0.08)] p-3">
                         <div class="relative">
-                            <img src="<?= base_url('images/1.jpg') ?>"
+                            <img src="<?= base_url('images/1.png') ?>"
                                  class="rounded-lg w-full h-[170px] object-cover">
 
                             <!-- Badge -->
@@ -685,7 +685,7 @@
                 <div class="swiper-slide">
                     <div class="bg-white rounded-xl shadow-[0_8px_25px_rgba(0,0,0,0.08)] p-3">
                         <div class="relative">
-                            <img src="<?= base_url('images/1.jpg') ?>"
+                            <img src="<?= base_url('images/1.png') ?>"
                                  class="rounded-lg w-full h-[170px] object-cover">
 
                             <!-- Badge -->
@@ -705,7 +705,7 @@
                 <div class="swiper-slide">
                     <div class="bg-white rounded-xl shadow-[0_8px_25px_rgba(0,0,0,0.08)] p-3">
                         <div class="relative">
-                            <img src="<?= base_url('images/1.jpg') ?>"
+                            <img src="<?= base_url('images/1.png') ?>"
                                  class="rounded-lg w-full h-[170px] object-cover">
 
                             <!-- Badge -->
@@ -725,7 +725,7 @@
                 <div class="swiper-slide">
                     <div class="bg-white rounded-xl shadow-[0_8px_25px_rgba(0,0,0,0.08)] p-3">
                         <div class="relative">
-                            <img src="<?= base_url('images/1.jpg') ?>"
+                            <img src="<?= base_url('images/1.png') ?>"
                                  class="rounded-lg w-full h-[170px] object-cover">
 
                             <!-- Badge -->
@@ -745,7 +745,7 @@
                 <div class="swiper-slide">
                     <div class="bg-white rounded-xl shadow-[0_8px_25px_rgba(0,0,0,0.08)] p-3">
                         <div class="relative">
-                            <img src="<?= base_url('images/1.jpg') ?>"
+                            <img src="<?= base_url('images/1.png') ?>"
                                  class="rounded-lg w-full h-[170px] object-cover">
 
                             <!-- Badge -->
@@ -765,7 +765,7 @@
                 <div class="swiper-slide">
                     <div class="bg-white rounded-xl shadow-[0_8px_25px_rgba(0,0,0,0.08)] p-3">
                         <div class="relative">
-                            <img src="<?= base_url('images/1.jpg') ?>"
+                            <img src="<?= base_url('images/1.png') ?>"
                                  class="rounded-lg w-full h-[170px] object-cover">
 
                             <!-- Badge -->
